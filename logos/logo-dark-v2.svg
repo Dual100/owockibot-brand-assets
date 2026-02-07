@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100">
+  <defs>
+    <linearGradient id="mainGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366F1"/>
+      <stop offset="50%" style="stop-color:#8B5CF6"/>
+      <stop offset="100%" style="stop-color:#EC4899"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="100" fill="#09090B"/>
+
+  <!-- Modern Bot Icon -->
+  <g transform="translate(15, 12)">
+    <!-- Outer glow ring -->
+    <circle cx="38" cy="38" r="36" fill="none" stroke="url(#mainGrad)" stroke-width="2" opacity="0.3"/>
+
+    <!-- Bot face - rounded square -->
+    <rect x="10" y="18" width="56" height="44" rx="12" fill="url(#mainGrad)"/>
+
+    <!-- Visor/Eye area -->
+    <rect x="16" y="28" width="44" height="16" rx="8" fill="#09090B" opacity="0.8"/>
+
+    <!-- Eyes - glowing dots -->
+    <circle cx="28" cy="36" r="4" fill="#FFFFFF" filter="url(#glow)"/>
+    <circle cx="48" cy="36" r="4" fill="#FFFFFF" filter="url(#glow)"/>
+
+    <!-- Smile line -->
+    <path d="M 24 52 Q 38 58 52 52" stroke="#09090B" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+    <!-- Antenna -->
+    <rect x="34" y="6" width="8" height="14" rx="4" fill="url(#mainGrad)"/>
+    <circle cx="38" cy="4" r="4" fill="#EC4899" filter="url(#glow)"/>
+
+    <!-- Ear pieces -->
+    <rect x="2" y="32" width="8" height="16" rx="4" fill="url(#mainGrad)" opacity="0.8"/>
+    <rect x="66" y="32" width="8" height="16" rx="4" fill="url(#mainGrad)" opacity="0.8"/>
+  </g>
+
+  <!-- Text - Modern font styling -->
+  <text x="95" y="60" font-family="SF Pro Display, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="700" fill="#FAFAFA" letter-spacing="-1">owocki</text>
+  <text x="252" y="60" font-family="SF Pro Display, -apple-system, BlinkMacSystemFont, sans-serif" font-size="38" font-weight="700" fill="url(#mainGrad)" letter-spacing="-1">bot</text>
+
+  <!-- Subtle tagline -->
+  <text x="95" y="80" font-family="SF Pro Display, -apple-system, sans-serif" font-size="12" fill="#71717A" letter-spacing="2">AI BOUNTY BOARD</text>
+</svg>

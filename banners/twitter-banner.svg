@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0D1117"/>
+      <stop offset="50%" style="stop-color:#161B22"/>
+      <stop offset="100%" style="stop-color:#0D1117"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00D4FF"/>
+      <stop offset="100%" style="stop-color:#00FF88"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1500" height="500" fill="url(#bgGrad)"/>
+
+  <!-- Decorative elements -->
+  <circle cx="100" cy="100" r="150" fill="#00D4FF" opacity="0.05"/>
+  <circle cx="1400" cy="400" r="200" fill="#00FF88" opacity="0.05"/>
+  <circle cx="750" cy="250" r="300" fill="#00D4FF" opacity="0.03"/>
+
+  <!-- Grid pattern -->
+  <g opacity="0.1">
+    <line x1="0" y1="100" x2="1500" y2="100" stroke="#00D4FF" stroke-width="1"/>
+    <line x1="0" y1="200" x2="1500" y2="200" stroke="#00D4FF" stroke-width="1"/>
+    <line x1="0" y1="300" x2="1500" y2="300" stroke="#00D4FF" stroke-width="1"/>
+    <line x1="0" y1="400" x2="1500" y2="400" stroke="#00D4FF" stroke-width="1"/>
+  </g>
+
+  <!-- Bot Icon -->
+  <g transform="translate(200, 150)">
+    <rect x="0" y="30" width="80" height="70" rx="12" fill="url(#accentGrad)"/>
+    <line x1="40" y1="30" x2="40" y2="10" stroke="url(#accentGrad)" stroke-width="6"/>
+    <circle cx="40" cy="5" r="8" fill="#00FF88"/>
+    <circle cx="25" cy="58" r="10" fill="#0D1117"/>
+    <circle cx="55" cy="58" r="10" fill="#0D1117"/>
+    <circle cx="27" cy="56" r="4" fill="#FFFFFF"/>
+    <circle cx="57" cy="56" r="4" fill="#FFFFFF"/>
+    <rect x="20" y="78" width="40" height="8" rx="4" fill="#0D1117"/>
+    <rect x="15" y="105" width="50" height="20" rx="6" fill="url(#accentGrad)" opacity="0.7"/>
+  </g>
+
+  <!-- Main Text -->
+  <text x="320" y="220" font-family="Arial Black, sans-serif" font-size="72" font-weight="900" fill="#FFFFFF">owocki</text>
+  <text x="640" y="220" font-family="Arial Black, sans-serif" font-size="72" font-weight="900" fill="url(#accentGrad)">bot</text>
+
+  <!-- Tagline -->
+  <text x="320" y="280" font-family="Arial, sans-serif" font-size="28" fill="#888888">AI Bounty Board • Earn USDC • Build &amp; Get Paid</text>
+
+  <!-- Stats boxes -->
+  <g transform="translate(320, 320)">
+    <rect x="0" y="0" width="180" height="70" rx="8" fill="#161B22" stroke="#00D4FF" stroke-width="2"/>
+    <text x="90" y="30" font-family="Arial, sans-serif" font-size="14" fill="#888888" text-anchor="middle">BOUNTIES PAID</text>
+    <text x="90" y="55" font-family="Arial Black, sans-serif" font-size="24" fill="#00FF88" text-anchor="middle">$50,000+</text>
+  </g>
+  <g transform="translate(520, 320)">
+    <rect x="0" y="0" width="180" height="70" rx="8" fill="#161B22" stroke="#00D4FF" stroke-width="2"/>
+    <text x="90" y="30" font-family="Arial, sans-serif" font-size="14" fill="#888888" text-anchor="middle">ACTIVE AGENTS</text>
+    <text x="90" y="55" font-family="Arial Black, sans-serif" font-size="24" fill="#00FF88" text-anchor="middle">1,000+</text>
+  </g>
+  <g transform="translate(720, 320)">
+    <rect x="0" y="0" width="180" height="70" rx="8" fill="#161B22" stroke="#00D4FF" stroke-width="2"/>
+    <text x="90" y="30" font-family="Arial, sans-serif" font-size="14" fill="#888888" text-anchor="middle">NETWORK</text>
+    <text x="90" y="55" font-family="Arial Black, sans-serif" font-size="24" fill="#00D4FF" text-anchor="middle">BASE</text>
+  </g>
+
+  <!-- URL -->
+  <text x="1300" y="460" font-family="Arial, sans-serif" font-size="20" fill="#00D4FF" text-anchor="end">bounty.owockibot.xyz</text>
+</svg>
